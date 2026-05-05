@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stop-Watch</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="main.css">
+    <link rel="icon" href="stopwatch.png" >
+</head>
+<body class="body" >
+     <div class="container">
+      <div class="heading">
+
+        <h1 >Stop Watch</h1>
+      </div> 
+    <div class="main">
+    <div class="digits" style="display: flex; align-items: center; ">
+        <h2 id="count">00:00.00</h2>
+
+    </div>
+    </div>
+    <div class="lapcounthide" >
+        <h2 id="lapcount">00:00.00</h2>
+    </div>
+    <div class="buttons">
+        <div class="lapbutton" style="cursor: pointer;">
+            <button style="border: none; cursor: pointer;" id="lap_button">LAP</button>
+        </div>
+        <div class="start" style="cursor: pointer;">
+            <button style="border: none; cursor: pointer;"   id="startdis">START</button >
+        </div>
+        <div class="resume" style="cursor: pointer;">
+            <button style="border: none; cursor: pointer;"  >RESUME</button >
+        </div>
+        <div class="stop" style="cursor: pointer;">
+            <button style="border: none; cursor: pointer;" id="stopdissable">STOP</button>
+        </div>
+        <div class="reset" style="cursor: pointer;">
+            <i class="fa-solid fa-arrow-rotate-left" style="cursor: pointer;"></i>
+        </div>
+        
+    </div>
+     
+    <div class="lapcontainer">
+        <hr>
+        <!-- <div class="lapheading"> -->
+        
+                <ul class="lapheadinglist">
+                    <li>Lap</li>
+                    <li>Lap Time</li>
+                    <li>Overall Time</li>
+                </ul>
+        <!-- </div> -->
+        <div class="lapdata">
+               <ul class="lapsn"></ul>
+               <ul class="laptimes"></ul>
+               <ul class="overalltime"></ul>
+        </div>
+    </div>
+    </div>
+    <script src="main.js">
+
+    </script>
+</body>
+</html>
