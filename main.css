@@ -1,1 +1,172 @@
+html, .body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.body {
+  display: flex;
+  background-color: rgb(157, 195, 228);
+  justify-content: center;
+  align-items: center;
+}
+.lapbody{
+  align-items: normal;
+}
+.container{
+    background-color: #576CA8;
+    justify-content: center;
+    align-items: center;
+    width: 40vh;
+    color: white;
+    border-radius: 20px;
+    padding: 2vh;
+    position: fixed;
+}
+.heading{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.digits{
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+    height: 10vh;
+    background-color: #274690;
+    border-radius: 20px;
+    width: 30vh;
+    
+}
+.lapcounthide{
+     display: none;
+}
+.lapcountview{
+    display: block;
+    display: flex; 
+     align-items: center; 
+     justify-content: center; 
+}
+.main{
+    display: flex;
+    justify-content: center;
+}
+.buttons{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 5vh;
+}
+.start{
+    display: flex;
+    align-items: center;
+    background-color:#F5F3F5 ;
+    color: #576CA8;
+    padding: 2px;
+    border-radius: 10px;
+    height: 3vh;
+}
+.starthide{
+    display: none;
+    
+}
+.lapbutton{
+    display: flex;
+    justify-content: center;
+    display: none;
+}
+.lapbuttonview{
+    display: block;
+    display: flex;
+    align-items: center;
+    background-color:#F5F3F5 ;
+    color: #576CA8;
+    padding: 2px;
+    border-radius: 10px;
+    height: 3vh;
+    
+}
+.resume{
+    display: none;
+}
+.resumeview{
+    display: block;
+    display: flex;
+    align-items: center;
+    background-color:#F5F3F5 ;
+    color: #576CA8;
+    padding: 2px;
+    border-radius: 10px ;
+    height: 3vh;
+
+}
+.stop{
+    display: flex;
+    align-items: center;
+    background-color:#F5F3F5 ;
+    color: #576CA8;
+    padding: 2px;
+    border-radius: 10px ;
+    height: 3vh;
+}
+.stophide{
+    display: none;
+}
+.reset{
+    display: none;
+    /* display: flex;
+    align-items: center;
+    background-color:#F5F3F5 ;
+    color: #576CA8;
+    padding: 2px;
+    border-radius: 10px;
+    height: 3vh; */
+}
+.resetview{
+    display: block;
+    display: flex;
+    align-items: center;
+    background-color:#F5F3F5 ;
+    color: #576CA8;
+    padding: 2px;
+    border-radius: 10px;
+    height: 3vh;
+
+}
+
+
+.lapcontainer{
+    display: none;
+}
+.lapcontainerview{
+    display: block;
+}
+
+.lapheadinglist{
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 40px;
+    margin-bottom: 1px;
+}
+.lapdata{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 70px;
+}
+.lapsn{
+    list-style-type: none;
+}
+.laptimes{
+    list-style-type: none;
+}
+.overalltime{
+    list-style-type: none;
+}
+
+
+
 
